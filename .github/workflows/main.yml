@@ -9,6 +9,6 @@ jobs:
       - name: Mostrar mensaje
         run: echo "Hola actions"
       - name: Bajar codigo
-        run: actions/checkout@v7
+        uses: actions/checkout@v7
       - name: Probar codigo
         run: python3 main.py

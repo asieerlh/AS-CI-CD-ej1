@@ -7,4 +7,4 @@ jobs:
 
     steps:
       - name: Mostrar mensaje
-      run: echo "Hola actions"
+        run: echo "Hola actions"

@@ -21,7 +21,7 @@ jobs:
           pytest test.py
 
       - name: construir_imagen
-        uses: docker/build-push-action@v
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: Dockerfile
